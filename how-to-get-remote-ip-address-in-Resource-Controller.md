@@ -16,7 +16,7 @@ in the method and inject a context value with ChannelHandlerContext type.
 
 if you use Nginx as load balancer before restful service server, you can make nginx.conf like this:
 
-location /resteasy/ {
+`location /resteasy/ {
                                 proxy_pass    http://192.168.30.58:8082;
                                 proxy_redirect          off;
                                 proxy_set_header        Host $host:$server_port;
@@ -31,7 +31,8 @@ location /resteasy/ {
                                 proxy_buffers          4 32k;
                                 proxy_busy_buffers_size 64k;
                                 proxy_temp_file_write_size 64k;
-                        }
+                        }`
+
 
 so you can write your method as following:
 
